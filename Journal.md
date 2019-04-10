@@ -32,7 +32,7 @@ Some of the feedback included the following:
 
 As a result, instead of adding more, I decided to streamline the gameplay by keeping it very simple.  The way to win the game is by highest score, in keeping with traditional pinball.  Decided that a goal saved by the goalie has a negative effect on the score.
 
-Playtest #3
+## Playtest #3
 
 Dressed for soccer gameplay by adding appropriate sounds.  For example, the flippers and bumpers had the sound of a ball being kicked and the goalie glove has the sound of a soccer goalie punching a ball.  When you score on the goalie you are cheered with “gooooooooooal”.  The “Game Over” sign is accompanied by the three whistles that end a soccer game.  A background photo of a soccer stadium provides an appropriate backdrop. 
 
